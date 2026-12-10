@@ -1,5 +1,9 @@
+
 *.db
 instance/
+*.txt
+!requirements.txt
+*.md
 !README.md
 __pycache__/
 venv/
